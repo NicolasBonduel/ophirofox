@@ -106,6 +106,7 @@
     , "https://nouveau-europresse-com.univ-eiffel.idm.oclc.org/*"
     , "https://nouveau-europresse-com.ezproxy.unilim.fr/*"
     , "https://nouveau-europresse-com.ezproxy.uphf.fr/*"
+    , "https://nouveau-europresse-com.neoma-bs.idm.oclc.org/*"
     , "https://nouveau-europresse-com.rennes-sb.idm.oclc.org/*"
     , "https://nouveau-europresse-com.hub.tbs-education.fr/*"
     , "https://nouveau-europresse-com.ezproxy.univ-perp.fr/*"
@@ -130,6 +131,7 @@
     , "https://nouveau-eureka-cc.ezproxy.biblioottawalibrary.ca/*"
     , "https://nouveau-europresse-com.ville-geneve.idm.oclc.org/*"
     , "https://nouveau-europresse-com.kedge.idm.oclc.org/*"
+    , "https://nouveau-europresse-com.ezproxybsb.ad.univ-paris3.fr/"
   ],
   "background": {
     "scripts": [
@@ -1104,6 +1106,10 @@
           "name": "Bibliothèque publique d'Ottawa",
           "AUTH_URL": "https://ezproxy.biblioottawalibrary.ca/login?qurl=https://nouveau.eureka.cc/access/ip/default.aspx?un=opladminU_1"
         },
+        { 
+          "name": "Bibliothèque Sainte-Barbe", 
+          "AUTH_URL": "https://ezproxybsb.ad.univ-paris3.fr/login?=&url=http://nouveau.europresse.com/access/ip/default.aspx?un=pantheonT_1"
+        },
         {
           "name": "Bibliothèque Sainte-Geneviève (BSG)",
           "AUTH_URL": "http://bsg-ezproxy.univ-paris3.fr/login?url=https://nouveau.europresse.com/access/ip/default.aspx?un=pantheonT_1"
@@ -1131,6 +1137,10 @@
         {
           "name": "École Centrale de Lyon (ECL)",
           "AUTH_URL": "https://ec-lyon.idm.oclc.org/login?url=https://nouveau.europresse.com/access/ip/default.aspx?un=LYONT_7"
+        },
+        {
+          "name": "École Centrale Méditerranée",
+          "AUTH_URL": "https://externe.centrale-med.fr/europress.html"
         },
         {
           "name": "École Centrale de Nantes",
@@ -1258,6 +1268,10 @@
           "AUTH_URL": "http://mediaproxy.imtbs-tsp.eu/login?url=https://nouveau.europresse.com/access/ip/default.aspx?un=U033137T_8"
         },
         {
+          "name": "NEOMA Business School",
+          "AUTH_URL": "https://neoma-bs.idm.oclc.org/login?url=https://nouveau.europresse.com/access/ip/default.aspx?un=U033490T_1"
+        },
+        {
           "name": "Rennes School of Business",
           "AUTH_URL": "https://rennes-sb.idm.oclc.org/login?url=https://nouveau.europresse.com/access/ip/default.aspx?un=RENNES2T_2"
         },
@@ -1267,7 +1281,7 @@
         },
         {
           "name": "Sciences Po Paris",
-          "AUTH_URL": "https://catalogue-bibliotheque.sciencespo.fr/view/action/uresolver.do?operation=resolveService&package_service_id=20109524480005808&institutionId=5808&customerId=5800&VE=true",
+          "AUTH_URL": "https://catalogue-bibliotheque.sciencespo.fr/view/action/uresolver.do?operation=resolveService&package_service_id=33958686590005808&institutionId=5808&customerId=5800&VE=true",
           "PROXY_URL": "https://nouveau-europresse-com.scpo.idm.oclc.org/*"
         },
         {
@@ -1553,6 +1567,10 @@
         {
           "name": "Université de Toulouse",
           "AUTH_URL": "https://gorgone.univ-toulouse.fr/login?url=https://nouveau.europresse.com/access/ip/default.aspx?un=CAPITOLET_6"
+        },
+        {
+          "name": "Université de technologie Tarbes occitanie Pyrénées",
+          "AUTH_URL": "https://gorgone.univ-toulouse.fr/login?url=https://nouveau.europresse.com/access/ip/default.aspx?un=CAPITOLET_15"
         },
         {
           "name": "Institut national polytechnique de Toulouse et ENVT",

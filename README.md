@@ -1,7 +1,5 @@
 # ophirofox ![icône Ophirofox](https://raw.githubusercontent.com/lovasoa/ophirofox/master/ophirofox/icons/48.png)
 
-### ⚠️ L'extension est à nouveau disponible pour <a href="https://chromewebstore.google.com/detail/ophirofox/mmmjkgckgcpankonbgbianpnfenbhodf">Google Chrome</a>.
-### ⚠️ L'extension est officiellement disponible sur Firefox + Firefox Android 📱 depuis le <a href="https://addons.mozilla.org/fr/firefox/addon/ophirofox/">store officiel (addons.mozilla.org)</a>.
 
 Une extension pour navigateurs qui permet de lire la plupart des titres de presse, comme les articles du **Monde**, du **Figaro**, de **Libération** et du **Monde Diplomatique** avec son compte **Europresse**.
 
@@ -9,6 +7,11 @@ Une extension pour navigateurs qui permet de lire la plupart des titres de press
     <a href="https://addons.mozilla.org/fr/firefox/addon/ophirofox/"><img src="https://github.com/user-attachments/assets/eae883da-2669-4469-a61d-6a532a986f3b" hspace="20"></a>
     <a href="https://chromewebstore.google.com/detail/ophirofox/mmmjkgckgcpankonbgbianpnfenbhodf"><img src="https://github.com/user-attachments/assets/8c3ab829-e8bd-4db3-8bd0-f0820ea21375" hspace="20"></a>
 </p>
+
+#### Télécharger pour <a href="https://chromewebstore.google.com/detail/ophirofox/mmmjkgckgcpankonbgbianpnfenbhodf">Google Chrome</a>.
+#### Télécharger pour Firefox / Firefox Android 📱 depuis le <a href="https://addons.mozilla.org/fr/firefox/addon/ophirofox/">store officiel (addons.mozilla.org)</a>.
+#### Pour iOS et Safari, il faudra passer par un <a href='#userscript-ios-safari'>userscript</a>.
+---
 
 Comme illustré ci-dessous, l'extension ajoute un bouton **Lire sur Europresse** sur les articles réservés aux abonnés des journaux compatibles.
 
@@ -31,6 +34,22 @@ Ce mode est désactivé par défaut. Pour l'activer, cochez **Lire en place (bê
 Journaux pris en charge : Challenges, Courrier international, L'Express, L'Humanité, L'Obs, L'Opinion, La Croix, La Dépêche du Midi, La Tribune, La Voix du Nord, Le Figaro, Le Monde, Le Monde diplomatique, Le Parisien, Le Télégramme, Les Échos, Libération, Nice-Matin, Ouest-France, Sciences et Avenir, Sud Ouest et Télérama. D'autres captures sont dans le dossier [`screenshots`](screenshots).
 
 Le texte vient uniquement d'Europresse, et un article peut ne pas y être encore, ou n'y être qu'en partie : le bouton **Élargir la recherche** essaie alors d'autres recherches.
+
+## Sommaire
+
+- [Partenaires Europresse supportés](#partenaires-europresse-supportés)
+- [Sites supportés](#sites-supportés)
+  - [Presse nationale](#presse-nationale)
+  - [Presse régionale](#presse-régionale)
+  - [Presse étrangère](#presse-étrangère)
+- [Instructions d'installation](#instructions-dinstallation)
+  - [Chrome, Edge, Brave et similaires sur ordinateur](#chrome-edge-brave-opera-vivaldi-et-similaires-sur-ordinateur)
+  - [Firefox sur ordinateur](#firefox-sur-ordinateur)
+  - [Android avec Firefox](#android-avec-firefox)
+  - [Userscript (iOS, Safari)](#userscript-ios-safari)
+- [Comment ajouter un nouveau partenaire Europresse](#comment-ajouter-un-nouveau-partenaire-europresse)
+- [Comment l'extension fonctionne](#comment-lextension-fonctionne)
+- [Licence](#licence)
 
 ## Partenaires Europresse supportés
 
@@ -109,21 +128,23 @@ Vous pouvez proposer d'autres sites Web de médias en ouvrant une [demande ici-m
 
 # Instructions d'installation
 
+## Chrome, Edge, Brave, Opera, Vivaldi et similaires sur ordinateur
+
+• Télécharger Ophirofox sur le [Chrome Web Store](https://chrome.google.com/webstore/detail/ophirofox/mmmjkgckgcpankonbgbianpnfenbhodf).
+• Une fois installée, bien penser à sélectionner votre partenaire Europresse dans les paramètres de l'extension.
+
+<details>
+  <summary><i>Déplier pour voir les instructions d'installation sans passer par le Google Web Store</i></summary>
+
 ## Firefox sur ordinateur
 
 • Téléchargez Ophirofox sur [addons.mozilla.org](https://addons.mozilla.org/fr/firefox/addon/ophirofox/) (AMO - Addons Mozilla Org).
+• Une fois installée, bien penser à sélectionner votre partenaire Europresse dans les paramètres de l'extension.
+
+La dernière version (signée où non par Mozilla), est dans tous les cas toujours disponible via Github via le tag `current`, [ici](https://github.com/lovasoa/ophirofox/releases/tag/current).
 
 ---
 
-La dernière version (non signée), est toujours disponible via Github, [ici](https://github.com/lovasoa/ophirofox/releases/tag/current).
-
-## Chrome, Edge et similaires sur ordinateur
-
-• Télécharger Ophirofox sur le [Chrome Web Store](https://chrome.google.com/webstore/detail/ophirofox/mmmjkgckgcpankonbgbianpnfenbhodf).
-
----
-
-Les instructions suivantes peuvent êtres suivies pour installer la dernière version sans passer par le Google Web Store  :
  - [Téléchargez le code source de l'extension depuis la branche 'mv3'](https://github.com/lovasoa/ophirofox/archive/mv3.zip)
  - Décompresser le fichier zip
  - Ouvrir l'adresse `chrome://extensions/`, où bien `Menu (•••)` > `Paramètres` > `Extensions`
@@ -132,18 +153,20 @@ Les instructions suivantes peuvent êtres suivies pour installer la dernière ve
  - Puis choisir le dossier « *ophirofox-mv3* » à l'intérieur du code téléchargé.
  - **Ne pas déplacer ce dossier** de l'endroit où il est, sinon l'extension ne pourra plus être chargée.
 
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/d8f1c11c-d6b3-4001-a236-24fff87b022a" />
+<img  alt="image" src="https://github.com/user-attachments/assets/d8f1c11c-d6b3-4001-a236-24fff87b022a" />
+</details>
 
 ## Android avec Firefox
 
-Télécharger l'extension depuis le store : [addons.mozilla.org](https://addons.mozilla.org/fr/firefox/addon/ophirofox/) (AMO - Addons Mozilla Org).
+• Télécharger l'extension depuis le store : [addons.mozilla.org](https://addons.mozilla.org/fr/firefox/addon/ophirofox/) (AMO - Addons Mozilla Org).
+Une fois installée, bien penser à sélectionner votre partenaire Europresse dans les paramètres de l'extension.
 
 <img width="360" alt="Capture d'écran Firefox AMO Sur Android" src="https://github.com/user-attachments/assets/3c25b2cd-14f9-484e-9432-2c07f26906b4" />
 
---- 
-
-_Ancienne documentation (obsolète)_  
-
+<details>
+  <summary><i>Déplier pour voir l'ancienne documentation d'installation sur Android (obsolète)</i></summary>
+   
+---
 Depuis la version 122 de Firefox publiée le 23 janvier 2024, il est maintenant possible d'installer une extension non publiée sur le Web Store de Mozilla en activant les paramètres avancés sur Android. Les étapes à suivre sont :
 - Téléchargez le fichier `ophirofox.xpi` depuis les *releases* [ici](https://github.com/lovasoa/ophirofox/releases/latest) ,
 - Allez dans Paramètres de Firefox, direction « À propos de Firefox » 
@@ -153,9 +176,11 @@ Depuis la version 122 de Firefox publiée le 23 janvier 2024, il est maintenant 
 
 À terme, Firefox devrait proposer une manière plus simple d'installer manuellement des extensions.
 
-## Userscript pour des besoins spécifiques
+</details>
 
-Un projet annexe récupère la dernière version publiée de l'extension sur ce dépôt et la concatène en un seul *userscript*. Ce script est un fichier qui peut être installé par l'intermédiaire d'autres extensions, comme Violentmonkey, Greasemonkey ou Tampermonkey.  
+## Userscript (iOS, Safari)
+
+Un projet annexe récupère la dernière version publiée de l'extension sur ce dépôt et la concatène en un seul *userscript*. Ce script est un fichier qui peut être installé par l'intermédiaire d'autres extensions, comme `Violentmonkey`, `Greasemonkey`, `Tampermonkey` où encore l'extension `Userscript` gratuite sur iOS et macOS.  
 Ceci est une alternative pour faire tourner le code sur les plateformes où Ophirofox n'est pas disponible, par exemple sur Safari pour iOS et macOS. 
 
 Le projet annexe *ophirofox-userscript* [se trouve ici](https://github.com/Write/ophirofox-userscript).
